@@ -1,6 +1,6 @@
 ### Overview
 
-![](https://github.com/aaa-mariah-weathersby/OLB_Metrics/blob/master/docs/sprint-a.jpg)
+![](https://github.com/aaa-mariah-weathersby/OLB_Metrics/blob/master/docs/sprint-aa.jpg)
 
 ### Workflow
 
