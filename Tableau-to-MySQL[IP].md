@@ -1,7 +1,7 @@
 ### Installing MySQL
 Go to MySQL page to [download](https://dev.mysql.com/downloads/file/?id=476460) the correct instance
 >NOTE: During installation process, you must provide a Username and Password. Please save the Username and Password you
-provided as you will need them at a later time.
+provided as you will need them later when connecting to Tableau.
 
 ### Configuring MySQL
 In order to load external files into the database you must ensure the `local_infile` property is `ON`. To check if your version has `local_infile` enabled:
