@@ -54,4 +54,16 @@ CREATE TABLE quote_not_bind (
 
 
 ### Connecting MySQL to Tableau
+1. Launch Tableau and navigate to the "connect" menu on the upper left hand corner.
+
+2. Select "MySQL". Configure MySQL connection as follows:
+```
+Server: localhost
+Port: 3306
+Username: username you provided when installing MySQL
+Password: password you provided when installing MySQL
+```
+
+Leave default values for server and port as "localhost" and "3306".
+
 
