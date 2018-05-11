@@ -63,4 +63,11 @@ Port: 3306
 Username: username you provided when installing MySQL
 Password: password you provided when installing MySQL
 ```
+3. Select Sign In.
+
+4. Select "Database" dropdown on the left hand panel and select the database you want to connect to.
+>NOTE: Once you select your database, a list of the tables will appear on the left hand panel
+
+5. Drag the table of your choice to the "drag here" panel and click "update now".
+>NOTE: Before updating, you should see your columns with no data filled in. After updating, your columns should be populated with data. 
 
