@@ -64,6 +64,3 @@ Username: username you provided when installing MySQL
 Password: password you provided when installing MySQL
 ```
 
-Leave default values for server and port as "localhost" and "3306".
-
-
