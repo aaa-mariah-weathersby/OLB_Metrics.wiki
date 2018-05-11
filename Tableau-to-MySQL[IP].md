@@ -3,37 +3,53 @@ Go to MySQL page to [download](https://dev.mysql.com/downloads/file/?id=476460) 
 
 
 ### Configuring MySQL
+In order to load external files into the database you must ensure the `local_infile` property is `ON`. To check if your version has `local_infile` enabled:
 ```
 SHOW VARIABLES LIKE 'local_infile';
+```
+
+If variable is set to `OFF`:
+```
 SET GLOBAL local_infile = 1;
 ```
 
-
 ### Creating MySQL DB/Tables
+1. Create a database in your MySQL instance:
+> NOTE: In order for Tableau to be able to process the injected data you must declare the `DEFAULT CHARACTER SET` to `utf8
+
 ```
 CREATE DATABASE OLB_Reports 
 	DEFAULT CHARACTER SET utf8
 	DEFAULT COLLATE utf8_general_ci;
 ```
 
-`USE OLB_Reports;`
+2. Switch over to created database:
 
 ```
-CREATE TABLE quotes1 (
+USE OLB_Reports;
+```
+
+3. Create a new table called `quotes` for storage of all quote objects with given schema:
+```
+CREATE TABLE quotes (
 	quote_id CHAR(20), 
 	date_created CHAR(20),
 	type CHAR(20)
 );
 ```
+   * Associated quotes.txt file needs to adhere to following schema with a tab delimiter:
+```quote_id date_created type```
 
-
+4. Create a new table called `quote_not_bind` for storage of all QNB quote objects with :
 ```
 CREATE TABLE quote_not_bind (
 	quote_id CHAR(20), 
 	rule_name CHAR(255)
 );
 ```
+   * Associated quote_not_bind.txt file needs to adhere to following schema with a tab delimiter:
+```quote_id rule_names```
+> NOTE: lists of multiple rule_names are space delimited
 
 
-LOAD DATA LOCAL INFILE '/Users/n903129/Desktop/quote1.txt' INTO TABLE quotes;
 
