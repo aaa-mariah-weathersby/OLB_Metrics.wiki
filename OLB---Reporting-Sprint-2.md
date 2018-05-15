@@ -2,7 +2,7 @@ Workflow (Work In Progress)
 
 ( 1 ) Extract Quotes from Mainframe DB2 (Manual)
 
-( 2 ) Run DataParserAndLoad Program to insert data into local MySQL instance
+( 2 ) Run DataParserAndLoad Program to insert data into local MySQL instance (Manual)
 
 ( 3 ) Tableau's Data Source will by MySQL
 
