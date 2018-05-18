@@ -70,6 +70,11 @@ select q.quote_id, date_created, type, premium_offered, rule_name from quotes q 
 ```
 
 ### Connecting MySQL to Tableau
+
+#### Load 
+
+#### First Time Manual Connection
+
 1. Launch Tableau and navigate to the "connect" menu on the upper left hand corner.
 
 2. Select "MySQL". Configure MySQL connection as follows:
