@@ -14,6 +14,8 @@ If variable is set to `OFF`:
 SET GLOBAL local_infile = 1;
 ```
 
+> Alternatively, you can run insert statements if the above is not working.
+
 ### Creating MySQL DB/Tables
 1. Create a database in your MySQL instance:
 > NOTE: In order for Tableau to be able to process the injected data you must declare the `DEFAULT CHARACTER SET` to `utf8
@@ -33,9 +35,10 @@ USE OLB_Reports;
 3. Create a new table called `quotes` for storage of all quote objects with given schema:
 ```
 CREATE TABLE quotes (
-	quote_id CHAR(20), 
-	date_created CHAR(20),
-	type CHAR(20)
+    quote_id CHAR(20), 
+    date_created CHAR(20),
+    type CHAR(20),
+    premium_offered CHAR(1)
 );
 ```
    * Associated quotes.txt file needs to adhere to following schema with a tab delimiter:
@@ -52,6 +55,19 @@ CREATE TABLE quote_not_bind (
 ```quote_id rule_names```
 > NOTE: lists of multiple rule_names are space delimited
 
+### Manual SQL Statements
+
+#### Sample Inserts
+
+```
+insert into quotes values ('9012345', '03-04-2018', 'QuoteNotBind', '0');
+insert into quote_not_bind values ('9012345', 'VSR > 27');
+```
+
+#### Tableau consolidate view of data to render all reports
+```
+select q.quote_id, date_created, type, premium_offered, rule_name from quotes q left join quote_not_bind qnb on q.quote_id = qnb.quote_id
+```
 
 ### Connecting MySQL to Tableau
 1. Launch Tableau and navigate to the "connect" menu on the upper left hand corner.
