@@ -73,6 +73,12 @@ select q.quote_id, date_created, type, premium_offered, rule_name from quotes q 
 
 #### Load 
 
+File > Import Workbook
+
+Select the (Quotes2.twb)[https://github.com/aaa-mariah-weathersby/OLB_Metrics/blob/parser_v2/tableau/Quotes2.twb].
+
+> NOTE : This file should also be on the master branch.
+
 #### First Time Manual Connection
 
 1. Launch Tableau and navigate to the "connect" menu on the upper left hand corner.
