@@ -75,7 +75,7 @@ select q.quote_id, date_created, type, premium_offered, rule_name from quotes q 
 
 File > Import Workbook
 
-Select the (Quotes2.twb)[https://github.com/aaa-mariah-weathersby/OLB_Metrics/blob/parser_v2/tableau/Quotes2.twb].
+Select the [Quotes2.twb](https://github.com/aaa-mariah-weathersby/OLB_Metrics/blob/parser_v2/tableau/Quotes2.twb).
 
 > NOTE : This file should also be on the master branch.
 
