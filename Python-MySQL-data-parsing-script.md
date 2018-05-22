@@ -7,7 +7,7 @@ The python script `processfile.py` located at [BE/parser](https://github.com/aaa
 1. Process each row to extract out the `CACHED_DATA` column as a quote
    1. Split by data column separator `\x00\x00`
    1. Remove 2 binary characters
-   1. Remove `\x00\x00` padding
+   1. Remove `\x00` padding
 1. Write quote data to `DATA.txt`
 
 This script requires:
